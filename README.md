@@ -22,17 +22,23 @@ Lower the scaling policy's target CPU value to 50% to make scaling trigger soone
 Select Web Server 1 (the original instance used to create the AMI) and terminate it, since it is no longer needed once the Auto Scaling group is managing instances independently.
 
 ## OUTPUT
-<img width="1920" height="1200" alt="Screenshot (249)" src="https://github.com/user-attachments/assets/4cbb1947-7942-4459-a482-36d6c3247d7a" />
-<img width="1920" height="1200" alt="Screenshot (250)" src="https://github.com/user-attachments/assets/99d1cb26-b0b7-4a76-9da2-872b202443e2" />
-<img width="1920" height="1200" alt="Screenshot (251)" src="https://github.com/user-attachments/assets/257afc6d-75c5-4296-89e9-c0ffbab8aba8" />
-<img width="1920" height="1200" alt="Screenshot (252)" src="https://github.com/user-attachments/assets/b665d45e-8337-4806-bf9b-7db6535dbe63" />
-<img width="1920" height="1200" alt="Screenshot (253)" src="https://github.com/user-attachments/assets/047f1421-4542-4eb5-9625-beb8c500460f" />
-<img width="1920" height="1200" alt="Screenshot (254)" src="https://github.com/user-attachments/assets/a4d3b5ba-27f3-4d46-a957-c09f00b674a7" />
-<img width="1920" height="1200" alt="Screenshot (255)" src="https://github.com/user-attachments/assets/9616345e-b5c2-4960-ac9a-4812d1e549b8" />
-<img width="1920" height="1200" alt="Screenshot (257)" src="https://github.com/user-attachments/assets/096ba578-a31e-4ce2-93cb-8f777a6e860e" />
-<img width="1920" height="1200" alt="Screenshot (259)" src="https://github.com/user-attachments/assets/7be06ed2-9331-41f7-b283-5ce5c4d7c8d6" />
-<img width="1920" height="1200" alt="Screenshot (258)" src="https://github.com/user-attachments/assets/08940f20-e6a3-4bfe-9c9c-cb659eb4825a" />
-<img width="1915" height="928" alt="637671314-12445bd5-3bc7-4649-845c-ed365fb60a1f" src="https://github.com/user-attachments/assets/d195eb50-5a1c-4982-bf22-6887130861a5" />
+<img width="1912" height="1031" alt="Screenshot 2026-11-22 100429" src="https://github.com/user-attachments/assets/147a99c5-834b-496f-974c-642ca9775908" />
+<img width="1916" height="1032" alt="Screenshot 2026-11-22 100440" src="https://github.com/user-attachments/assets/3fd0f031-5337-4115-b129-0f7dfec98e15" />
+<img width="1917" height="1037" alt="Screenshot 2026-11-22 100510" src="https://github.com/user-attachments/assets/7ec02c05-b5d1-43da-a03f-c638bcf87179" />
+<img width="1917" height="1032" alt="Screenshot 2026-11-22 100702" src="https://github.com/user-attachments/assets/870d3843-28e8-445d-81d4-3695ad0d1bc4" />
+<img width="1917" height="1031" alt="Screenshot 2026-11-22 100957" src="https://github.com/user-attachments/assets/99a8cb22-f841-4790-b41a-827898605bda" />
+<img width="1917" height="1033" alt="Screenshot 2026-11-22 101103" src="https://github.com/user-attachments/assets/1031b148-7224-440f-ba85-18eb178444ac" />
+<img width="1917" height="1035" alt="Screenshot 2026-11-22 101127" src="https://github.com/user-attachments/assets/54208c1f-5655-47c9-a1b6-bc6ac15bda34" />
+<img width="1911" height="1003" alt="Screenshot 2026-11-22 103736" src="https://github.com/user-attachments/assets/b86d493e-2061-4428-92b1-16b1a5225fbb" />
+<img width="947" height="1020" alt="Screenshot 2026-11-22 105153" src="https://github.com/user-attachments/assets/26837e9a-3344-4a01-8a8a-58041460b5b4" />
+
+
+
+
+
+
+
+
 
 ## RESULT
 Thus, an AMI was created from a running EC2 instance, a Load Balancer was configured to distribute traffic across multiple instances, an Auto Scaling group was set up with a target tracking scaling policy, and the infrastructure was verified to automatically scale out under increased load using CloudWatch alarms.
